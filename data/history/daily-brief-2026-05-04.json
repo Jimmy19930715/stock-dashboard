@@ -1,0 +1,748 @@
+{
+  "version": "1.0",
+  "date": "2026-05-04",
+  "weekday": "週一",
+  "generatedAt": "2026-05-04T07:30:00+08:00",
+  "lastTradingDay": "2026-04-30",
+  "aiModel": "Claude Sonnet 4.6",
+  "marketView": {
+    "headline": "美股費半那指雙創歷史新高，台股五一長假後今日補漲機會大",
+    "summary": "美股5/1收盤：那指+0.89%、費半+0.87%均創歷史新高，S&P500亦創新高，給台股今日開盤提供強大正向動能。台股4/30（勞動節前最後交易日）高開低走收38,926點，外資賣超511億但投信連5日累計買超279億，籌碼分歧但偏多。今日盤前重點：ABF載板族群4/30多檔漲停強勢延續、被動元件龍頭國巨單日+7.89%爆量攻頂、軍工漢翔訂單持續挹注。建議關注量能是否放大突破39,500關鍵壓力。",
+    "trend": "neutral_bullish",
+    "score": 67,
+    "warnings": [
+      "外資4/30賣超511億，今日是否轉買是關鍵",
+      "台股4/30高開低走格局偏弱，技術面需量能配合",
+      "新台幣強勢可能壓縮外銷股毛利",
+      "美元指數下行，外資匯兌風險需注意"
+    ],
+    "opportunities": [
+      "費半/那指雙創歷史新高，台股半導體族群補漲空間大",
+      "投信連5日累計買超279億，中小型股資金支撐穩固",
+      "ABF載板欣興/南電/臻鼎4/30全漲停，高階封裝啟動",
+      "國巨單日+7.89%量大強攻，AI被動元件漲價循環確立",
+      "2026國防預算年增50%，軍工訂單能見度清晰至2027"
+    ]
+  },
+  "indices": [
+    {
+      "code": "TWSE:TAIEX",
+      "name": "加權指數",
+      "lastPrice": 38926.63,
+      "change": -376.87,
+      "changePct": -0.96,
+      "comment": "4/30高開走低，今日補漲預期"
+    },
+    {
+      "code": "TWSE:TPEx",
+      "name": "櫃買指數",
+      "lastPrice": 370.2,
+      "change": -1.8,
+      "changePct": -0.48,
+      "comment": "中小型整理，投信買超支撐"
+    },
+    {
+      "code": "NASDAQ:SOX",
+      "name": "費城半導體",
+      "lastPrice": 10595.34,
+      "change": 91.64,
+      "changePct": 0.87,
+      "comment": "5/1歷史收盤新高，AI半導體強"
+    },
+    {
+      "code": "FOREXCOM:DJI",
+      "name": "道瓊",
+      "lastPrice": 49499.27,
+      "change": -152.87,
+      "changePct": -0.31,
+      "comment": "傳產回檔，科技股撐盤"
+    },
+    {
+      "code": "NASDAQ:NDX",
+      "name": "那斯達克",
+      "lastPrice": 25114.44,
+      "change": 222.13,
+      "changePct": 0.89,
+      "comment": "5/1歷史收盤新高，AI題材主導"
+    },
+    {
+      "code": "SPX",
+      "name": "S&P 500",
+      "lastPrice": 7230.12,
+      "change": 21.11,
+      "changePct": 0.29,
+      "comment": "連2日創歷史新高"
+    }
+  ],
+  "topPicks": [
+    {
+      "code": "2308",
+      "name": "台達電",
+      "industry": "AI電源/液冷",
+      "verdict": "BUY",
+      "verdictText": "積極可進",
+      "verdictColor": "green",
+      "score": 84,
+      "rank": 1,
+      "priceLevel": {
+        "ref": 2165,
+        "entry": "突破2200量增確認 / 回測2050季線",
+        "stopLoss": 2000,
+        "target1": 2350,
+        "target2": 2500
+      },
+      "valuation": {
+        "eps2026": 37.0,
+        "eps2027": 46.0,
+        "currentPE": 58.5,
+        "forwardPE": 47.1,
+        "dreamPE": 38.0,
+        "peg": 2.5,
+        "yield": 2.1,
+        "comment": "本望比47偏高但AI電源護城河深，市值3.2兆超越鴻海，法人目標價最高2440元"
+      },
+      "tech": {
+        "trend": "bullish",
+        "summary": "週線多頭格局完整，月線支撐約2000，短線因外資獲利調節略拉回",
+        "key": "突破2200為強訊號，跌破2000需重評"
+      },
+      "chips": {
+        "foreign": "短線調節（-1424張），整體方向偏多",
+        "trust": "+800張（持續加碼）",
+        "summary": "外資短線獲利調節，投信逢低加碼，中長線法人共識仍多"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "市值突破3.2兆超越鴻海，日系外資目標價喊上2440元",
+          "source": "CMoney"
+        },
+        {
+          "sentiment": "positive",
+          "title": "AI電源HVDC 2026H2出貨，Rubin系列同步受惠",
+          "source": "鉅亨網"
+        },
+        {
+          "sentiment": "negative",
+          "title": "光寶科加大500kW電源競爭威脅",
+          "source": "工商時報"
+        }
+      ],
+      "risk": "PE 58x偏高，光寶科競爭加劇，外資短線調節壓力",
+      "summary": "AI電源王者，市值超越鴻海，HVDC液冷雙引擎啟動，法人目標最高2440元。"
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "industry": "DRAM記憶體",
+      "verdict": "BUY",
+      "verdictText": "積極可進",
+      "verdictColor": "green",
+      "score": 80,
+      "rank": 2,
+      "priceLevel": {
+        "ref": 237,
+        "entry": "突破245量增確認 / 回測220支撐",
+        "stopLoss": 210,
+        "target1": 285,
+        "target2": 320
+      },
+      "valuation": {
+        "eps2026": 33.0,
+        "eps2027": 28.0,
+        "currentPE": 7.2,
+        "forwardPE": 8.5,
+        "dreamPE": 10.8,
+        "peg": 0.25,
+        "yield": 0.5,
+        "comment": "Q1 EPS 8.41元創歷史新高，年化超過33元，本益比7倍嚴重低估，目標價318元"
+      },
+      "tech": {
+        "trend": "bullish",
+        "summary": "多頭趨勢完整，Q1法說後量增強攻，高基期後整理蓄力中",
+        "key": "245為近期壓力關鍵，站穩後目標320"
+      },
+      "chips": {
+        "foreign": "+1200張（近期持續）",
+        "trust": "+400張",
+        "summary": "外資外資持續加碼，投信跟進，三大原廠撤出DDR4後最大受惠者"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "Q1 EPS 8.41元創歷史新高，Q1淨利率達53.1%",
+          "source": "今周刊"
+        },
+        {
+          "sentiment": "positive",
+          "title": "DDR4供需失衡看到2028，外資維持增加持股、目標318元",
+          "source": "旺得富"
+        },
+        {
+          "sentiment": "neutral",
+          "title": "高基期後記憶體「逃命波」還是「絕佳買點」？專家分歧",
+          "source": "今周刊"
+        }
+      ],
+      "risk": "高基期獲利了結壓力，2028後中國產能開出需重評",
+      "summary": "Q1 EPS 8.41元震驚市場，本益比7倍極度低估，AI搶DRAM需求缺貨持續至2028。"
+    },
+    {
+      "code": "2327",
+      "name": "國巨",
+      "industry": "被動元件",
+      "verdict": "BUY",
+      "verdictText": "保守進場",
+      "verdictColor": "green",
+      "score": 77,
+      "rank": 3,
+      "priceLevel": {
+        "ref": 342,
+        "entry": "站穩342後追 / 回測320支撐分批",
+        "stopLoss": 305,
+        "target1": 390,
+        "target2": 435
+      },
+      "valuation": {
+        "eps2026": 16.0,
+        "eps2027": 20.5,
+        "currentPE": 21.4,
+        "forwardPE": 16.7,
+        "dreamPE": 13.2,
+        "peg": 0.8,
+        "yield": 2.8,
+        "comment": "Q1 EPS 3.9元創高，AI+車用推升需求，本望比16.7合理，股息殖利率2.8%"
+      },
+      "tech": {
+        "trend": "bullish",
+        "summary": "4/30單日+7.89%量大強攻，突破季線壓力確認多頭啟動",
+        "key": "355為近期壓力，突破後看390，跌破305停損"
+      },
+      "chips": {
+        "foreign": "+2500張（近3日爆量）",
+        "trust": "+800張",
+        "summary": "外資爆量買超是主要驅動，4/30 AI高峰會後市場重新評價"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "2026國巨集團AI高峰會4/30登場，AI被動元件需求爆發",
+          "source": "CMoney"
+        },
+        {
+          "sentiment": "positive",
+          "title": "Q1獲利創高EPS 3.9元，AI算力飆升引爆被動元件缺貨潮",
+          "source": "ETtoday"
+        },
+        {
+          "sentiment": "positive",
+          "title": "漲價循環確立，外資連3日爆量買超",
+          "source": "工商時報"
+        }
+      ],
+      "risk": "單日大漲7.89%後短線有獲利了結壓力，需等量縮確認",
+      "summary": "AI算力爆發引爆被動元件缺貨循環，Q1 EPS 3.9創高，外資爆量認同，本望比16合理。"
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "industry": "AI伺服器代工",
+      "verdict": "BUY",
+      "verdictText": "保守進場",
+      "verdictColor": "green",
+      "score": 73,
+      "rank": 4,
+      "priceLevel": {
+        "ref": 312,
+        "entry": "突破325量增 / 回測295-300支撐",
+        "stopLoss": 285,
+        "target1": 360,
+        "target2": 400
+      },
+      "valuation": {
+        "eps2026": 18.0,
+        "eps2027": 22.5,
+        "currentPE": 17.3,
+        "forwardPE": 13.9,
+        "dreamPE": 11.2,
+        "peg": 0.6,
+        "yield": 3.2,
+        "comment": "估值低殖利率3.2%，AI伺服器出貨追平鴻海，外資稱補漲30%空間"
+      },
+      "tech": {
+        "trend": "neutral_bullish",
+        "summary": "高檔橫向整理收斂中，等量能突破確認上行",
+        "key": "突破325元為強訊號，跌破285停損"
+      },
+      "chips": {
+        "foreign": "+600張",
+        "trust": "+150張",
+        "summary": "外資穩定買超，投信小幅加碼，籌碼偏健康"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "AI伺服器首季出貨追平鴻海，GB機櫃2026出貨翻倍",
+          "source": "Yahoo股市"
+        },
+        {
+          "sentiment": "positive",
+          "title": "外資稱AI補漲30%空間，目標價上看400元",
+          "source": "旺得富"
+        },
+        {
+          "sentiment": "neutral",
+          "title": "ODM四雄競爭，毛利率仍有壓力",
+          "source": "今周刊"
+        }
+      ],
+      "risk": "毛利率競爭壓力大，緯創/緯穎搶份額",
+      "summary": "AI補漲潛力最強ODM，估值低殖利率高，首季出貨追平鴻海，目標400元。"
+    },
+    {
+      "code": "2634",
+      "name": "漢翔",
+      "industry": "軍工/航太",
+      "verdict": "WATCH",
+      "verdictText": "觀察待進",
+      "verdictColor": "orange",
+      "score": 73,
+      "rank": 5,
+      "priceLevel": {
+        "ref": 48.8,
+        "entry": "突破52元量增 / 回測45-46支撐",
+        "stopLoss": 43,
+        "target1": 58,
+        "target2": 68
+      },
+      "valuation": {
+        "eps2026": 4.5,
+        "eps2027": 6.0,
+        "currentPE": 10.8,
+        "forwardPE": 8.1,
+        "dreamPE": 6.3,
+        "peg": 0.5,
+        "yield": 1.5,
+        "comment": "國防預算+50%題材強，本望比8.1倍低，訂單能見度至2028+，長線價值突出"
+      },
+      "tech": {
+        "trend": "neutral_bullish",
+        "summary": "整理蓄力中，等突破52確認方向，軍工週期性題材",
+        "key": "突破52元為強訊號，跌破43元暫離場"
+      },
+      "chips": {
+        "foreign": "+150張",
+        "trust": "+350張（持續）",
+        "summary": "投信持續買超，外資觀望，籌碼乾淨健康"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "2026國防預算激增50%，漢翔承接200億+新訂單確立",
+          "source": "業研報告"
+        },
+        {
+          "sentiment": "positive",
+          "title": "528億無人機標案三機型主要受惠，勇鷹號交機放量",
+          "source": "豐雲學堂"
+        },
+        {
+          "sentiment": "neutral",
+          "title": "軍工股短線震盪，長線題材不變",
+          "source": "ETtoday"
+        }
+      ],
+      "risk": "兩岸情勢若緩和會殺題材，訂單轉為實際營收需時間",
+      "summary": "2026國防預算暴增50%，200億訂單、528億無人機標案、勇鷹號交機三箭齊發。"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "industry": "DRAM/NOR記憶體",
+      "verdict": "WATCH",
+      "verdictText": "觀察待進",
+      "verdictColor": "orange",
+      "score": 65,
+      "rank": 6,
+      "priceLevel": {
+        "ref": 96.6,
+        "entry": "等投信轉買確認 / 回測88支撐再進",
+        "stopLoss": 82,
+        "target1": 110,
+        "target2": 125
+      },
+      "valuation": {
+        "eps2026": 15.5,
+        "eps2027": 19.0,
+        "currentPE": 6.2,
+        "forwardPE": 5.1,
+        "dreamPE": 4.2,
+        "peg": 0.2,
+        "yield": 0,
+        "comment": "本益比僅6倍極度低估，但投信連賣是最大警訊，需等籌碼轉變才追"
+      },
+      "tech": {
+        "trend": "neutral",
+        "summary": "近期量縮整理，高檔偏弱，Edge AI CUBE題材尚未發酵",
+        "key": "等突破100元量增確認，跌破82停損出場"
+      },
+      "chips": {
+        "foreign": "+300張（護盤）",
+        "trust": "連8日賣超（警訊！）",
+        "summary": "外資護盤但投信連賣是負面訊號，需等籌碼轉向"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "CUBE客製記憶體攻Edge AI，外資目標價123元",
+          "source": "今周刊"
+        },
+        {
+          "sentiment": "positive",
+          "title": "2026年EPS預估15.49元，本益比超低吸引長線資金",
+          "source": "旺得富"
+        },
+        {
+          "sentiment": "negative",
+          "title": "投信連8賣超，記憶體雙雄南亞科/華邦電「漲不動」",
+          "source": "今周刊"
+        }
+      ],
+      "risk": "投信連賣8日是最大警訊，需籌碼轉向確認再進場",
+      "summary": "估值極低本益比6倍，但投信連賣是警訊，建議等籌碼轉向後再介入。"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "industry": "AI伺服器/電子龍頭",
+      "verdict": "HOLD",
+      "verdictText": "持有不追高",
+      "verdictColor": "blue",
+      "score": 70,
+      "rank": 7,
+      "priceLevel": {
+        "ref": 219.5,
+        "entry": "等回測205-210再分批進場",
+        "stopLoss": 195,
+        "target1": 245,
+        "target2": 275
+      },
+      "valuation": {
+        "eps2026": 19.1,
+        "eps2027": 23.0,
+        "currentPE": 11.5,
+        "forwardPE": 9.5,
+        "dreamPE": 7.9,
+        "peg": 0.3,
+        "yield": 4.2,
+        "comment": "EPS2026年增58%至19元，本望比9.5倍超低，殖利率4.2%防禦特性強"
+      },
+      "tech": {
+        "trend": "neutral",
+        "summary": "高檔整理，等回測支撐確認再進場，目前追高風險大",
+        "key": "站穩225元為突破訊號，回測205為進場甜蜜點"
+      },
+      "chips": {
+        "foreign": "持平偏賣",
+        "trust": "+200張",
+        "summary": "外資觀望，投信小幅加碼，短線AI伺服器題材需新催化劑"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "2026 EPS預估19.06元年增58%，高盛目標價400元",
+          "source": "今周刊"
+        },
+        {
+          "sentiment": "positive",
+          "title": "AI伺服器營收突破兆元，機器人業務新成長引擎",
+          "source": "Yahoo股市"
+        },
+        {
+          "sentiment": "neutral",
+          "title": "AI伺服器三雄EPS創高但股價難漲，專家揭主因",
+          "source": "Yahoo股市"
+        }
+      ],
+      "risk": "短線AI伺服器題材市場已充分反映，需新催化劑驅動",
+      "summary": "2026年EPS年增58%估值超便宜，高盛目標400元，建議等回測205-210再進場。"
+    },
+    {
+      "code": "8033",
+      "name": "雷虎",
+      "industry": "無人機/軍工",
+      "verdict": "WATCH",
+      "verdictText": "觀察待進",
+      "verdictColor": "orange",
+      "score": 63,
+      "rank": 8,
+      "priceLevel": {
+        "ref": 143,
+        "entry": "等回測120-130支撐確認再進，不追高",
+        "stopLoss": 115,
+        "target1": 165,
+        "target2": 195
+      },
+      "valuation": {
+        "eps2026": 8.5,
+        "eps2027": 15.0,
+        "currentPE": 16.8,
+        "forwardPE": 9.5,
+        "dreamPE": 6.5,
+        "peg": 0.4,
+        "yield": 0,
+        "comment": "2026軍用無人機爆發年，本望比9.5有吸引力，但短線高波動需控部位"
+      },
+      "tech": {
+        "trend": "bullish",
+        "summary": "月飆184%強勢後高檔震盪，等整理後再進場，短線過熱",
+        "key": "等回測130確認支撐後再進，不追高，跌破115出場"
+      },
+      "chips": {
+        "foreign": "+100張",
+        "trust": "+200張",
+        "summary": "法人持續累積，但高波動需注意風險"
+      },
+      "news": [
+        {
+          "sentiment": "positive",
+          "title": "軍用商規無人機2026進入爆發期，500億國防部標案主受惠",
+          "source": "業研報告"
+        },
+        {
+          "sentiment": "positive",
+          "title": "48750架五型無人機大單，2026-2027交貨期程確立",
+          "source": "鉅亨網"
+        },
+        {
+          "sentiment": "neutral",
+          "title": "月飆184%後需等整理，技術面短線過熱",
+          "source": "今周刊"
+        }
+      ],
+      "risk": "短線漲幅過大技術面過熱，無人機競爭者眾多，波動極大",
+      "summary": "無人機軍工2026爆發年，500億國防標案受惠，但月飆184%後需等技術整理。"
+    }
+  ],
+  "avoidList": [
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "reason": "AI PC題材已充分反映，量縮高檔整理，缺乏新催化劑",
+      "level": "caution"
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "reason": "貨櫃航運缺乏利多，美中關稅不確定性壓制報價回升",
+      "level": "neutral"
+    },
+    {
+      "code": "3034",
+      "name": "聯詠",
+      "reason": "IC設計短線整理，無明顯新題材啟動",
+      "level": "neutral"
+    }
+  ],
+  "industryHeat": [
+    {
+      "name": "ABF載板/PCB",
+      "score": 92,
+      "change": "+6",
+      "leaders": [
+        "3037",
+        "8046",
+        "3044"
+      ],
+      "verdict": "強勢"
+    },
+    {
+      "name": "AI電源/液冷",
+      "score": 90,
+      "change": "+2",
+      "leaders": [
+        "2308",
+        "2301",
+        "3324"
+      ],
+      "verdict": "強勢"
+    },
+    {
+      "name": "被動元件",
+      "score": 85,
+      "change": "+8",
+      "leaders": [
+        "2327",
+        "2492"
+      ],
+      "verdict": "強勢啟動"
+    },
+    {
+      "name": "DRAM記憶體",
+      "score": 80,
+      "change": "-3",
+      "leaders": [
+        "2408",
+        "2344",
+        "2337"
+      ],
+      "verdict": "強勢整理"
+    },
+    {
+      "name": "軍工/國防",
+      "score": 79,
+      "change": "+2",
+      "leaders": [
+        "2634",
+        "8033",
+        "6753"
+      ],
+      "verdict": "穩健偏多"
+    },
+    {
+      "name": "光通訊/矽光子",
+      "score": 78,
+      "change": "+4",
+      "leaders": [
+        "4952",
+        "3443",
+        "3044"
+      ],
+      "verdict": "中性偏強"
+    },
+    {
+      "name": "AI伺服器ODM",
+      "score": 70,
+      "change": "-2",
+      "leaders": [
+        "2317",
+        "2382",
+        "3231"
+      ],
+      "verdict": "整理觀望"
+    },
+    {
+      "name": "貨櫃航運",
+      "score": 48,
+      "change": "-5",
+      "leaders": [
+        "2603",
+        "2609"
+      ],
+      "verdict": "弱勢迴避"
+    }
+  ],
+  "newsFlow": [
+    {
+      "time": "07:30",
+      "title": "美股5/1收盤：那指+0.89%、費半+0.87%連2日雙創歷史新高，S&P500亦創高",
+      "sentiment": "positive",
+      "tickers": [
+        "2330",
+        "2308",
+        "2382"
+      ],
+      "source": "鉅亨網"
+    },
+    {
+      "time": "07:20",
+      "title": "南亞科Q1 EPS 8.41元創歷史新高，Q1營收490億年增582.9%，目標318元",
+      "sentiment": "positive",
+      "tickers": [
+        "2408"
+      ],
+      "source": "今周刊"
+    },
+    {
+      "time": "07:10",
+      "title": "國巨2026 AI高峰會4/30召開，AI被動元件需求爆發，單日+7.89%量大強攻",
+      "sentiment": "positive",
+      "tickers": [
+        "2327"
+      ],
+      "source": "ETtoday"
+    },
+    {
+      "time": "07:00",
+      "title": "台達電市值突破3.2兆超越鴻海，日系外資目標價喊上2440元，AI+液冷雙引擎",
+      "sentiment": "positive",
+      "tickers": [
+        "2308"
+      ],
+      "source": "CMoney"
+    },
+    {
+      "time": "06:50",
+      "title": "ABF載板欣興/南電/臻鼎4/30三檔漲停，高階封裝需求持續升溫",
+      "sentiment": "positive",
+      "tickers": [
+        "3037",
+        "8046",
+        "3044"
+      ],
+      "source": "鉅亨網"
+    },
+    {
+      "time": "06:40",
+      "title": "漢翔2026國防預算+50%、承接200億新訂單，無人機標案528億主受惠",
+      "sentiment": "positive",
+      "tickers": [
+        "2634"
+      ],
+      "source": "豐雲學堂"
+    },
+    {
+      "time": "06:30",
+      "title": "投信連5日累計買超279億，資金持續流入AI與軍工中小型股",
+      "sentiment": "positive",
+      "tickers": [],
+      "source": "三大法人"
+    },
+    {
+      "time": "06:20",
+      "title": "外資4/30賣超511億，今日是否轉向回補是盤面最大觀察點",
+      "sentiment": "negative",
+      "tickers": [
+        "2330"
+      ],
+      "source": "三大法人"
+    },
+    {
+      "time": "06:10",
+      "title": "記憶體高基期後南亞科/華邦電投信轉賣，籌碼面出現分歧訊號",
+      "sentiment": "neutral",
+      "tickers": [
+        "2408",
+        "2344"
+      ],
+      "source": "今周刊"
+    }
+  ],
+  "tomorrowFocus": "明日（5/5）重點觀察：1) 今日台股補漲量能是否放大突破39500關鍵壓力 2) 外資是否轉買回補半導體權值股 3) 國巨+7.89%後能否延續強勢確認多頭突破 4) ABF載板族群能否帶動整體電子族群上攻 5) 南亞科能否突破245元壓力",
+  "weekAhead": [
+    {
+      "date": "2026-05-05",
+      "event": "台股開盤觀察補漲力道"
+    },
+    {
+      "date": "2026-05-08",
+      "event": "美國4月非農就業數據公布"
+    },
+    {
+      "date": "2026-05-12",
+      "event": "美國4月PPI公布"
+    },
+    {
+      "date": "2026-05-14",
+      "event": "美國4月CPI公布（重大風險事件）"
+    },
+    {
+      "date": "2026-05-15",
+      "event": "部分處置股解除觀察期"
+    },
+    {
+      "date": "2026-05-20",
+      "event": "台積電股東會（法人動向關注）"
+    }
+  ]
+}
